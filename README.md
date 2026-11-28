@@ -2,6 +2,10 @@
  
 Audit Canadian job postings, track 45-day interview follow-ups, keep records for three years.
  
+**Live demo:** https://hireguardop.streamlit.app/
+ 
+The demo shares one temporary database between all visitors and has no login. Use sample or made-up data only, never real applicant details.
+ 
 ## Run
     pip install -r requirements.txt
     streamlit run app.py
@@ -24,4 +28,7 @@ Records are stored in `data/hireguard.db` on the machine running the app. Applic
 are stored unencrypted, and the app has no login, so run it somewhere only trusted people can reach.
 The vault detects edits and removals inside it; keep a copy of the "Full fingerprint" outside the
 machine to prove nothing was cut from the end.
+ 
+## License
+[MIT](LICENSE)
  
